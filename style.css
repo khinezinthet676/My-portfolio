@@ -16,7 +16,7 @@
 
 .logo{
     color:blue;
-    font-size: medium;
+    font-size: 30px;
     font-style: oblique;
     font-weight: bolder;
 }
@@ -44,8 +44,8 @@ ul li a{
     font-size: medium;
     font-weight: bold;
     font-style: italic;
-    color: burlywood;
-    margin-top: -3%;
+    color: black;
+    margin-top: -7%;
     transition: cubic-bezier(0.075, 0.82, 0.165, 1);
 
 }
@@ -86,4 +86,45 @@ ul li a:hover{
 
 .info a:hover{
     background-color: blue;
+}
+
+.image{
+    width: 30%;
+    height: 60%;
+    position: absolute;
+    left: 100%;
+    bottom: 0%
+}
+
+
+.image img{
+    position: absolute;
+    height: 140%;
+    right:40%;
+    transform: translate(-55%);
+    bottom:0%;
+    transition: right 2s ease ;
+}
+
+.image:hover .girl{
+    right: 55%;
+}
+
+.icon {
+    display: flex;
+    gap: 20px;
+    justify-content: left;
+    margin-top: 10px;
+    padding-left: 7%;
+}
+
+.icon a {
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 20px;
+}
+
+.icon ion-icon:hover {
+    color: blue;
 }
